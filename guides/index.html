@@ -25,12 +25,21 @@
   <link rel="preload" href="/fonts/Lato-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/Lato-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/zen.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXV2P92JJ3"></script>
   <script>
+    /* Google Analytics (same account as foca.work) loads only after the visitor accepts; see js/site.js. */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-LXV2P92JJ3');
+    window.focaLoadGA = function () {
+      if (window.focaGA) return;
+      window.focaGA = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-LXV2P92JJ3";
+      document.head.appendChild(s);
+      gtag("js", new Date());
+      gtag("config", "G-LXV2P92JJ3");
+    };
+    try { if (localStorage.getItem("focazen-consent") === "granted") window.focaLoadGA(); } catch (e) {}
   </script>
   <script type="application/ld+json">
 {
@@ -162,6 +171,7 @@
             <li><a href="mailto:foca.timer.app@gmail.com">Contact</a></li>
             <li><a href="/privacy-policy.html">Privacy</a></li>
             <li><a href="/terms-of-use.html">Terms</a></li>
+            <li><button type="button" class="linklike" data-cookie-settings>Cookie settings</button></li>
           </ul>
         </div>
       </div>

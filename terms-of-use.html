@@ -6,19 +6,65 @@
   <title>Terms of Use — FocaZen Tech</title>
   <meta name="description" content="Terms of Use for the FocaZen Tech website and Foca products.">
   <link rel="canonical" href="https://focazen.github.io/terms-of-use.html">
+  <meta property="og:title" content="Terms of Use — FocaZen Tech">
+  <meta property="og:description" content="Terms of Use for the FocaZen Tech website and Foca products.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://focazen.github.io/terms-of-use.html">
+  <meta property="og:site_name" content="FocaZen Tech">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://focazen.github.io/images/webclip.png">
+  <meta property="og:image:alt" content="FocaZen Tech mark">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Terms of Use — FocaZen Tech">
+  <meta name="twitter:description" content="Terms of Use for the FocaZen Tech website and Foca products.">
+  <meta name="twitter:image" content="https://focazen.github.io/images/webclip.png">
   <meta name="theme-color" content="#121212">
-  <link rel="icon" href="images/favicon.png?v=2" type="image/png" sizes="64x64">
-  <link rel="icon" href="images/favicon-32.png?v=2" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="images/webclip.png">
+  <link rel="icon" href="/images/favicon.png?v=2" type="image/png" sizes="64x64">
+  <link rel="icon" href="/images/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/images/webclip.png">
   <link rel="preload" href="/fonts/Lato-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/Lato-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/zen.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXV2P92JJ3"></script>
   <script>
+    /* Google Analytics (same account as foca.work) loads only after the visitor accepts; see js/site.js. */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-LXV2P92JJ3');
+    window.focaLoadGA = function () {
+      if (window.focaGA) return;
+      window.focaGA = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-LXV2P92JJ3";
+      document.head.appendChild(s);
+      gtag("js", new Date());
+      gtag("config", "G-LXV2P92JJ3");
+    };
+    try { if (localStorage.getItem("focazen-consent") === "granted") window.focaLoadGA(); } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://focazen.github.io/#organization",
+      "name": "FocaZen Tech",
+      "url": "https://focazen.github.io/",
+      "logo": "https://focazen.github.io/images/icon-foca.png",
+      "email": "foca.timer.app@gmail.com",
+      "description": "FocaZen Tech is a small independent studio and the maker of Foca."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://focazen.github.io/terms-of-use.html#page",
+      "url": "https://focazen.github.io/terms-of-use.html",
+      "name": "Terms of Use",
+      "publisher": {
+        "@id": "https://focazen.github.io/#organization"
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -78,13 +124,13 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a class="brand" href="/"><img src="/images/icon-foca.png" alt="" width="30" height="30">FocaZen Tech</a>
-          <p>Foca is a calm Pomodoro timer for Android, with ambient sounds for focus and a guided stretch for every break.</p>
+          <p>A calm focus timer for Android: sound for the work, a stretch for the break.</p>
         </div>
         <div>
           <h3>Foca</h3>
           <ul>
             <li><a href="/#features">Features</a></li>
-            <li><a href="/guides/pomodoro-timer-with-stretch-breaks.html">Stretch routine</a></li>
+            <li><a href="/guides/pomodoro-timer-with-stretch-breaks.html">Stretch breaks</a></li>
             <li><a href="/guides/">Guides</a></li>
             <li><a data-app="foca" data-platform="android" data-campaign="web_footer_android" href="https://play.google.com/store/apps/details?id=com.pomodoro.foca&amp;referrer=utm_source%3Dfocazen.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dfooter_android">Google Play</a></li>
           </ul>
@@ -92,10 +138,11 @@
         <div>
           <h3>Support</h3>
           <ul>
-            <li><a href="/faq.html">Help / FAQ</a></li>
+            <li><a href="/faq.html">Help center</a></li>
             <li><a href="mailto:foca.timer.app@gmail.com">Contact</a></li>
             <li><a href="/privacy-policy.html">Privacy</a></li>
             <li><a href="/terms-of-use.html">Terms</a></li>
+            <li><button type="button" class="linklike" data-cookie-settings>Cookie settings</button></li>
           </ul>
         </div>
       </div>

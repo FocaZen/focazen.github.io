@@ -31,7 +31,7 @@
     var href = anchor.href || "";
     var store = inferStore(href);
     if (!store) return;
-    if (typeof window.gtag !== "function") return;
+    if (typeof window.gtag !== "function" || !window.focaGA) return; // only after consent
     window.gtag("event", "store_click", {
       app: inferApp(anchor),
       store: store,

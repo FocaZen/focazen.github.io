@@ -4,21 +4,67 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy — FocaZen Tech</title>
-  <meta name="description" content="Privacy Policy for FocaZen Tech and the Foca app.">
+  <meta name="description" content="Privacy Policy for FocaZen Tech, the Foca app and this website, including how we use cookies and Google Analytics with your consent.">
   <link rel="canonical" href="https://focazen.github.io/privacy-policy.html">
+  <meta property="og:title" content="Privacy Policy — FocaZen Tech">
+  <meta property="og:description" content="Privacy Policy for FocaZen Tech, the Foca app and this website, including how we use cookies and Google Analytics with your consent.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://focazen.github.io/privacy-policy.html">
+  <meta property="og:site_name" content="FocaZen Tech">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://focazen.github.io/images/webclip.png">
+  <meta property="og:image:alt" content="FocaZen Tech mark">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy — FocaZen Tech">
+  <meta name="twitter:description" content="Privacy Policy for FocaZen Tech, the Foca app and this website, including how we use cookies and Google Analytics with your consent.">
+  <meta name="twitter:image" content="https://focazen.github.io/images/webclip.png">
   <meta name="theme-color" content="#121212">
-  <link rel="icon" href="images/favicon.png?v=2" type="image/png" sizes="64x64">
-  <link rel="icon" href="images/favicon-32.png?v=2" type="image/png" sizes="32x32">
-  <link rel="apple-touch-icon" href="images/webclip.png">
+  <link rel="icon" href="/images/favicon.png?v=2" type="image/png" sizes="64x64">
+  <link rel="icon" href="/images/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/images/webclip.png">
   <link rel="preload" href="/fonts/Lato-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/Lato-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/zen.css">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LXV2P92JJ3"></script>
   <script>
+    /* Google Analytics (same account as foca.work) loads only after the visitor accepts; see js/site.js. */
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-LXV2P92JJ3');
+    window.focaLoadGA = function () {
+      if (window.focaGA) return;
+      window.focaGA = true;
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "https://www.googletagmanager.com/gtag/js?id=G-LXV2P92JJ3";
+      document.head.appendChild(s);
+      gtag("js", new Date());
+      gtag("config", "G-LXV2P92JJ3");
+    };
+    try { if (localStorage.getItem("focazen-consent") === "granted") window.focaLoadGA(); } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://focazen.github.io/#organization",
+      "name": "FocaZen Tech",
+      "url": "https://focazen.github.io/",
+      "logo": "https://focazen.github.io/images/icon-foca.png",
+      "email": "foca.timer.app@gmail.com",
+      "description": "FocaZen Tech is a small independent studio and the maker of Foca."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://focazen.github.io/privacy-policy.html#page",
+      "url": "https://focazen.github.io/privacy-policy.html",
+      "name": "Privacy Policy",
+      "publisher": {
+        "@id": "https://focazen.github.io/#organization"
+      }
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -71,8 +117,16 @@
         <h2>Your Privacy Controls</h2>
         <p>While Foca owns the Foca application's code, databases, and all rights, you retain all rights to your data. You have choices regarding the information we collect and how it's used. Foca will never sell your personal data with a third party, and we will never share data to third parties without your permission. When absolutely necessary, Foca uses third party services and hosting partners who are GDPR-compliant. In such instances, we take essential security methods to guarantee that we comply with GDPR when sending and receiving data from third parties.</p>
 
-        <h2>Cookies</h2>
-        <p>Cookies are required on Foca's Website. We use them to collect visitors' preferences and thus to better optimize the user experience. Users can disable cookies in their browser settings. But please note that our services rely on cookies to function properly, and you may not be able to access certain features on our Website after disabling them.</p>
+        <h2 id="analytics">Cookies and Analytics on This Website</h2>
+        <p>This website (focazen.github.io) works without cookies. We only use cookies if you allow analytics.</p>
+        <h3>Google Analytics, only with your consent</h3>
+        <p>On your first visit we ask whether you agree to analytics. Only if you choose <strong>Accept</strong> do we load Google Analytics, a service of Google Ireland Limited and Google LLC. It then records which pages you view, how you arrived (for example from a search or a link), your device type, browser and operating system, your approximate location (country and city, worked out from your IP address) and taps on our Google Play links. Google Analytics does not log or store IP addresses. It sets two cookies on your device, <code>_ga</code> and <code>_ga_LXV2P92JJ3</code>, which last up to two years. If you choose <strong>Decline</strong>, Google Analytics is not loaded and nothing is sent to it.</p>
+        <p>The legal basis is your consent (Article 6(1)(a) GDPR). Analytics for this website is collected in the same Google Analytics account as foca.work, so that visits to both sites can be seen together. Google may process the data in the United States; Google LLC is certified under the EU-US Data Privacy Framework.</p>
+        <p>You can change your choice at any time with <strong>Cookie settings</strong> at the bottom of every page. If you withdraw your consent, the analytics cookies are deleted and Google Analytics is no longer loaded.</p>
+        <h3>Remembering your choice</h3>
+        <p>We remember whether you accepted or declined in your browser's local storage (under the name <code>focazen-consent</code>), so we don't ask on every page. It stays on your device and is not sent to us or anyone else.</p>
+        <h3>Hosting</h3>
+        <p>This website is hosted on GitHub Pages. GitHub may process technical request information, including your IP address, to deliver and secure the site. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>.</p>
 
         <h2>Information Security</h2>
         <p>We take reasonable administrative, physical and electronic measures designed to protect the information that we collect from or about you (including your PII) from unauthorized access, use or disclosure. When you enter sensitive information on our forms, we encrypt this data using SSL or other technologies. Please be aware, however, that no method of transmitting information over the Internet or storing information is completely secure. Accordingly, we cannot guarantee the absolute security of any information.</p>
@@ -80,7 +134,7 @@
         <h2>Changes to This Policy</h2>
         <p>If our Privacy Policy changes at some time in the future, we will not reduce your rights under this Privacy Policy without your explicit consent. We always indicate the date the latest changes were published. If changes are significant, we'll provide a more prominent notice (including, for certain services, email notification of Privacy Policy changes).</p>
         <p>Please check back periodically to keep informed of updates or changes to this Privacy Policy. By continuing to access and to use Foca, you are agreeing to be bound by the revised policy.</p>
-        <p>Date of Last Revision: October 20, 2020</p>
+        <p>Date of Last Revision: December 17, 2026</p>
         <p>Please contact us at <a href="mailto:foca.timer.app@gmail.com">foca.timer.app@gmail.com</a>, if you have any questions about our Privacy Policy.</p>
       </article>
     </div>
@@ -91,13 +145,13 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a class="brand" href="/"><img src="/images/icon-foca.png" alt="" width="30" height="30">FocaZen Tech</a>
-          <p>Foca is a calm Pomodoro timer for Android, with ambient sounds for focus and a guided stretch for every break.</p>
+          <p>A calm focus timer for Android: sound for the work, a stretch for the break.</p>
         </div>
         <div>
           <h3>Foca</h3>
           <ul>
             <li><a href="/#features">Features</a></li>
-            <li><a href="/guides/pomodoro-timer-with-stretch-breaks.html">Stretch routine</a></li>
+            <li><a href="/guides/pomodoro-timer-with-stretch-breaks.html">Stretch breaks</a></li>
             <li><a href="/guides/">Guides</a></li>
             <li><a data-app="foca" data-platform="android" data-campaign="web_footer_android" href="https://play.google.com/store/apps/details?id=com.pomodoro.foca&amp;referrer=utm_source%3Dfocazen.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dfooter_android">Google Play</a></li>
           </ul>
@@ -105,10 +159,11 @@
         <div>
           <h3>Support</h3>
           <ul>
-            <li><a href="/faq.html">Help / FAQ</a></li>
+            <li><a href="/faq.html">Help center</a></li>
             <li><a href="mailto:foca.timer.app@gmail.com">Contact</a></li>
             <li><a href="/privacy-policy.html">Privacy</a></li>
             <li><a href="/terms-of-use.html">Terms</a></li>
+            <li><button type="button" class="linklike" data-cookie-settings>Cookie settings</button></li>
           </ul>
         </div>
       </div>

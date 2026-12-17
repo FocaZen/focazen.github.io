@@ -55,6 +55,54 @@
     });
   }
 
+  // Cookie consent: Google Analytics only runs after the visitor accepts (see the head of each page).
+  var CONSENT_KEY = "focazen-consent";
+  function readConsent() { try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; } }
+  function saveConsent(v) { try { localStorage.setItem(CONSENT_KEY, v); } catch (e) {} }
+  function deleteAnalyticsCookies() {
+    document.cookie.split(";").forEach(function (c) {
+      var name = c.split("=")[0].trim();
+      if (!/^_ga/.test(name)) return;
+      [location.hostname, "." + location.hostname, ""].forEach(function (d) {
+        document.cookie = name + "=; Max-Age=0; path=/" + (d ? "; domain=" + d : "");
+      });
+    });
+  }
+  var banner = document.createElement("div");
+  banner.className = "consent";
+  banner.setAttribute("role", "region");
+  banner.setAttribute("aria-label", "Cookie consent");
+  banner.hidden = true;
+  banner.innerHTML =
+    '<p><strong>Can we count your visit?</strong> We\'d like to use Google Analytics to see which pages people read. ' +
+    'It sets cookies and only runs if you say yes. <a href="/privacy-policy.html#analytics">Privacy policy</a></p>' +
+    '<div class="consent-actions">' +
+    '<button type="button" class="btn btn-ghost btn-sm" data-consent="denied">Decline</button>' +
+    '<button type="button" class="btn btn-ghost btn-sm" data-consent="granted">Accept</button>' +
+    "</div>";
+  document.body.appendChild(banner);
+  banner.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-consent]");
+    if (!btn) return;
+    var choice = btn.getAttribute("data-consent");
+    var wasOn = !!window.focaGA;
+    saveConsent(choice);
+    banner.hidden = true;
+    if (choice === "granted") {
+      if (window.focaLoadGA) window.focaLoadGA();
+    } else if (wasOn) {
+      window["ga-disable-G-LXV2P92JJ3"] = true; // Google's opt-out switch: stop sending right away
+      deleteAnalyticsCookies();
+      location.reload();
+    } else {
+      deleteAnalyticsCookies();
+    }
+  });
+  if (!readConsent()) banner.hidden = false;
+  document.querySelectorAll("[data-cookie-settings]").forEach(function (b) {
+    b.addEventListener("click", function () { banner.hidden = false; banner.querySelector("button").focus(); });
+  });
+
   // Status-bar clock on the timer card.
   var clock = document.querySelector("[data-clock]");
   if (clock) {
