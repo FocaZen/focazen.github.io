@@ -74,10 +74,10 @@
   banner.setAttribute("aria-label", "Cookie consent");
   banner.hidden = true;
   banner.innerHTML =
-    '<p><strong>Can we count your visit?</strong> We\'d like to use Google Analytics to see which pages people read. ' +
-    'It sets cookies and only runs if you say yes. <a href="/privacy-policy.html#analytics">Privacy policy</a></p>' +
+    '<p><strong>We use cookies</strong> to understand how people use our site. ' +
+    'You can change your choice at any time in Cookie settings. <a href="/privacy-policy.html#analytics">Privacy policy</a></p>' +
     '<div class="consent-actions">' +
-    '<button type="button" class="btn btn-ghost btn-sm" data-consent="denied">Decline</button>' +
+    '<button type="button" class="btn btn-ghost btn-sm" data-consent="denied">Reject</button>' +
     '<button type="button" class="btn btn-ghost btn-sm" data-consent="granted">Accept</button>' +
     "</div>";
   document.body.appendChild(banner);
