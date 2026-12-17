@@ -149,7 +149,7 @@
       toggle.innerHTML = running
         ? '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>'
         : '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>';
-      document.title = running ? fmt(left) + " · " + (mode === "focus" ? "Focus" : "Break") + " · Foca" : baseTitle;
+      document.title = running ? fmt(left) + " · " + (mode === "focus" ? "Focus" : "Break") + " · FocaZen" : baseTitle;
     }
     function step() {
       left = Math.max(0, Math.round((endAt - Date.now()) / 1000));
