@@ -1,0 +1,24 @@
+# FocaZen Tech
+> FocaZen Tech makes Foca, a focus timer for Android that pairs timed work rounds with soundscapes and guided stretch breaks.
+
+## Key facts
+- Foca is a Pomodoro-style focus timer for Android, available on Google Play.
+- When a focus round ends, Foca guides a short stretch (neck, shoulders, back, hands, legs, whole body) with illustrations and spoken instructions.
+- A stretch can also be started at any time from the timer screen.
+- Foca plays soundscapes while you focus (more with Foca Plus), can chain rounds with Auto-Run (custom round counts with Foca Plus) and shows focus statistics by day, week and category.
+- Foca is free to download; Foca Plus is an optional monthly, yearly or one-time upgrade.
+- Foca does not block apps or websites.
+
+## App
+- Foca on Google Play: https://play.google.com/store/apps/details?id=com.pomodoro.foca
+
+## Pages
+- Home: https://focazen.github.io/
+- Help center: https://focazen.github.io/faq.html
+- Privacy policy: https://focazen.github.io/privacy-policy.html
+- Terms of use: https://focazen.github.io/terms-of-use.html
+
+## Guides
+- Guides: https://focazen.github.io/guides/
+- The Pomodoro Technique, explained: https://focazen.github.io/guides/pomodoro-timer-how-it-works.html
+- Stretch breaks between focus rounds: https://focazen.github.io/guides/pomodoro-timer-with-stretch-breaks.html

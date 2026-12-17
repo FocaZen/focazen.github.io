@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foca: Focus Timer With Stretch Breaks for Android · FocaZen Tech</title>
+  <meta name="description" content="Foca is a focus timer for Android: work in timed rounds with calming soundscapes, then let a short guided stretch fill your break.">
+  <link rel="canonical" href="https://focazen.github.io/">
+  <meta property="og:title" content="Foca: Focus Timer With Stretch Breaks for Android · FocaZen Tech">
+  <meta property="og:description" content="Foca is a focus timer for Android: work in timed rounds with calming soundscapes, then let a short guided stretch fill your break.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://focazen.github.io/">
+  <meta property="og:site_name" content="FocaZen Tech">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://focazen.github.io/images/webclip.png">
+  <meta property="og:image:alt" content="FocaZen Tech mark">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Foca: Focus Timer With Stretch Breaks for Android · FocaZen Tech">
+  <meta name="twitter:description" content="Foca is a focus timer for Android: work in timed rounds with calming soundscapes, then let a short guided stretch fill your break.">
+  <meta name="twitter:image" content="https://focazen.github.io/images/webclip.png">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" href="/images/favicon.png?v=2" type="image/png" sizes="64x64">
+  <link rel="icon" href="/images/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/images/webclip.png">
+  <link rel="preload" href="/fonts/Lato-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Lato-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/zen.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://focazen.github.io/#organization",
+      "name": "FocaZen Tech",
+      "url": "https://focazen.github.io/",
+      "logo": "https://focazen.github.io/images/icon-foca.png",
+      "email": "foca.timer.app@gmail.com",
+      "description": "FocaZen Tech is a small independent studio and the maker of Foca."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://focazen.github.io/#website",
+      "url": "https://focazen.github.io/",
+      "name": "FocaZen Tech",
+      "description": "Foca is a focus timer for Android: work in timed rounds with calming soundscapes, then let a short guided stretch fill your break.",
+      "publisher": {
+        "@id": "https://focazen.github.io/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://focazen.github.io/#foca-app",
+      "name": "Foca",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Android",
+      "url": "https://play.google.com/store/apps/details?id=com.pomodoro.foca",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.pomodoro.foca",
+      "description": "Foca is a Pomodoro-style focus timer for Android with adjustable sessions, soundscapes, guided stretch breaks, Auto-Run and focus statistics.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "description": "Free download on Google Play",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      ],
+      "author": {
+        "@id": "https://focazen.github.io/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does Foca do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Foca is a Pomodoro-style focus timer for Android. It plays background sounds while you work, guides a short stretch when you rest, can run rounds back to back with Auto-Run, and keeps statistics of your focus time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why not just use a regular timer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A plain timer only tells you when to stop. Foca also helps you settle in, with soundscapes such as forest, waves or café, and helps you recover, with a guided stretch in every break."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it cost anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Downloading Foca from Google Play is free. Foca Plus is an optional upgrade that unlocks extra sounds and lets you choose your own number of Auto-Run rounds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which devices can I use it on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android phones and tablets. You can get Foca from Google Play."
+          }
+        }
+      ],
+      "@id": "https://focazen.github.io/#faq"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/"><img src="/images/icon-foca.png" alt="" width="30" height="30">FocaZen Tech</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#features">Features</a>
+        <a href="/#stretch">Stretch</a>
+        <a href="/guides/">Guides</a>
+        <a href="/faq.html">Help</a>
+      </nav>
+      <a class="btn btn-peach btn-sm" data-app="foca" data-platform="android" data-campaign="web_nav_android" href="https://play.google.com/store/apps/details?id=com.pomodoro.foca&amp;referrer=utm_source%3Dfocazen.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dnav_android">Get the app</a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <a class="rating-pill rise" href="https://play.google.com/store/apps/details?id=com.pomodoro.foca&amp;showAllReviews=true"><span class="meter" style="--v:88%" aria-hidden="true"></span> 4.4 on Google Play · 100K+ downloads</a>
+          <h1 class="rise d1">Work in rounds.<br><em>Rest in motion.</em></h1>
+          <p class="lead rise d2">Foca keeps one task in front of you for 25 minutes, plays a quiet soundscape while you work, and turns every break into a short stretch you can follow along with.</p>
+          <div class="hero-actions rise d3">
+            <!-- iOS / macOS download badges hidden for now
+            <a class="badge" data-app="foca" data-platform="iphone" data-campaign="web_home_hero_iphone" href="https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217?platform=iphone">
+              <img src="images/app-store.svg" alt="Download on the App Store" width="120" height="40">
+            </a>
+            <a class="badge" data-app="foca" data-platform="mac" data-campaign="web_home_hero_mac" href="https://apps.apple.com/us/app/focus-pomodoro-timer-foca/id1526204217?platform=mac">
+              <img src="images/mac-app.svg" alt="Download on the Mac App Store" width="156" height="40">
+            </a>
+            -->
+            <a class="badge" data-app="foca" data-platform="android" data-campaign="web_home_hero_android" href="https://play.google.com/store/apps/details?id=com.pomodoro.foca&amp;referrer=utm_source%3Dfocazen.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dhome_hero_android"><img src="/images/google-play.svg" alt="Get it on Google Play" width="135" height="40"></a>
+            <div class="qr-mini"><!-- iPhone QR hidden for now: <figure class="qr"><span class="qr-code"><img src="images/qr/foca-ios.svg" alt="QR code to download Foca for iPhone" width="88" height="88" loading="lazy"><img class="qr-icon" src="images/icon-foca.png" alt="" width="24" height="24" loading="lazy"></span></figure> --><img src="/images/qr/foca-android.svg" alt="QR code to download Foca for Android" width="64" height="64"><span><strong>Scan to install</strong>Point your Android phone's camera here.</span></div>
+          </div>
+        </div>
+
+        <div class="timer-wrap rise d2">
+          <div class="timer-card" data-timer>
+            <div class="timer-status" aria-hidden="true"><span data-clock>10:53</span><i></i><b><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20l-3.2-3.9a5 5 0 0 1 6.4 0zM4.6 11a11.5 11.5 0 0 1 14.8 0l-1.6 2a9 9 0 0 0-11.6 0zM1.5 7.3a16.4 16.4 0 0 1 21 0l-1.6 2a13.9 13.9 0 0 0-17.8 0z"/></svg><svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="6.5" width="21" height="11" rx="2.5"/><rect x="4.5" y="9" width="13" height="6" rx="1" fill="currentColor" stroke="none"/><path d="M25.5 10.5v3" stroke-linecap="round"/></svg></b></div>
+            <div class="timer-top" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></div>
+            <div class="timer-body">
+              <div class="ring">
+                <svg viewBox="0 0 200 200" aria-hidden="true"><circle class="track" cx="100" cy="100" r="94"/><circle class="arc" cx="100" cy="100" r="94"/></svg>
+                <div class="ring-face">
+                  <span class="ring-label" data-label>0/4 · Start to focus</span>
+                  <span class="ring-time" data-time>25:00</span>
+                  <span class="ring-tag" data-tag><i></i>Work</span>
+                </div>
+              </div>
+              <div class="timer-controls">
+                <button class="round" type="button" data-toggle aria-label="Start"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button>
+                <a class="round" href="/guides/pomodoro-timer-with-stretch-breaks.html" aria-label="See the guided stretch routine"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.2" r="1.9" fill="currentColor" stroke="none"/><path d="M5 8.5l7 1.5 7-1.5"/><path d="M12 10v5"/><path d="M12 15l-3.5 6M12 15l3.5 6"/></svg></a>
+              </div>
+            </div>
+            <div class="timer-tabs" aria-hidden="true">
+              <span class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5" fill="currentColor" stroke="none"/></svg></span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 16v-4M12 16V9M15 16v-2"/></svg></span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/></svg></span>
+            </div>
+          </div>
+          <p class="timer-hint">This one really runs. Press play and give it a try: the app does the same, then leads you into a stretch.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video slot: set data-video="images/foca-video.mp4" (and data-poster) once the video is ready. -->
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <p class="eyebrow">What's inside</p>
+          <h2>Four small things that make focus stick.</h2>
+          <p>Focus with sound around you, exercise on every break, keep a rhythm that suits you, and recap where the hours went.</p>
+        </div>
+
+        <div class="panel reveal" id="foca">
+          <div class="panel-copy">
+            <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></div>
+            <p class="eyebrow">Focus</p>
+            <h2>Sink into one task.</h2>
+            <p>Press play and pick a soundscape: birdsong in a forest, waves on a shore, the hum of a café. The noise around you fades, and the next 25 minutes belong to a single piece of work.</p>
+            <ul class="chips"><li>Forest</li><li>Tide</li><li>Café</li><li>Storm</li><li>Clock</li><li>Bonfire</li><li>Books</li><li>Temple</li><li>Stream</li><li>Grass</li><li>Library</li><li class="plus">More sounds with Foca Plus</li></ul>
+          </div>
+          <div class="panel-media">
+            <img class="shot" src="/images/shot-android-timer.webp" alt="Foca focus timer on Android" width="540" height="1041" loading="lazy">
+            <img class="shot" src="/images/shot-android-sounds.webp" alt="Choosing a soundscape in Foca" width="540" height="1041" loading="lazy">
+          </div>
+        </div>
+
+        <div class="panel blue flip reveal" id="stretch">
+          <div class="panel-copy">
+            <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.2" r="1.9" fill="currentColor" stroke="none"/><path d="M5 8.5l7 1.5 7-1.5"/><path d="M12 10v5"/><path d="M12 15l-3.5 6M12 15l3.5 6"/></svg></div>
+            <p class="eyebrow">Exercise</p>
+            <h2>Move before you get stiff.</h2>
+            <p>Every break comes with a short exercise for your neck, shoulders, back, hands, legs and whole body, drawn step by step and spoken aloud. Feeling tight halfway through a round? The stretch button on the timer screen starts one straight away.</p>
+            <p><a class="btn btn-ghost btn-sm" href="/guides/pomodoro-timer-with-stretch-breaks.html">See the full routine →</a></p>
+          </div>
+          <div class="moves">
+            <figure><img src="/images/stretch-neck.webp" alt="Guided neck stretch in Foca" width="540" height="1041" loading="lazy"><figcaption>Neck</figcaption></figure>
+            <figure><img src="/images/stretch-shoulders.webp" alt="Guided shoulders stretch in Foca" width="540" height="1041" loading="lazy"><figcaption>Shoulders</figcaption></figure>
+            <figure><img src="/images/stretch-back.webp" alt="Guided back stretch in Foca" width="540" height="1041" loading="lazy"><figcaption>Back</figcaption></figure>
+            <figure><img src="/images/stretch-hands.webp" alt="Guided hands stretch in Foca" width="540" height="1041" loading="lazy"><figcaption>Hands</figcaption></figure>
+            <figure><img src="/images/stretch-legs.webp" alt="Guided legs stretch in Foca" width="540" height="1041" loading="lazy"><figcaption>Legs</figcaption></figure>
+            <figure><img src="/images/stretch-whole-body.webp" alt="Guided whole body stretch in Foca" width="540" height="1041" loading="lazy"><figcaption>Whole body</figcaption></figure>
+          </div>
+        </div>
+
+        <div class="panel reveal">
+          <div class="panel-copy">
+            <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></div>
+            <p class="eyebrow">Rhythm</p>
+            <h2>Find a pace you can keep.</h2>
+            <p>Begin with the classic 25 and 5, or slide each length to fit the work in front of you. Switch on Auto-Run and Foca carries you from focus to break and back, round after round, without a single tap.</p>
+            <ul class="settings-list">
+              <li><span>Focus length</span><b>25 min</b></li>
+              <li><span>Break length</span><b>5 min</b></li>
+              <li><span>Auto-Run</span><b>On</b></li>
+              <li><span>Rounds</span><b>4</b></li>
+            </ul>
+            <p class="faint" style="margin-top:14px">Choosing your own number of rounds comes with Foca Plus.</p>
+          </div>
+          <div class="panel-media">
+            <img class="shot" src="/images/shot-android-settings.webp" alt="Foca timer settings with Auto-Run" width="540" height="1041" loading="lazy">
+            <img class="shot" src="/images/shot-break.webp" alt="Foca break timer counting down" width="540" height="1041" loading="lazy">
+          </div>
+        </div>
+
+        <div class="panel flip reveal">
+          <div class="panel-copy">
+            <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-7"/></svg></div>
+            <p class="eyebrow">Recap</p>
+            <h2>See what your hours added up to.</h2>
+            <p>Tag each session as work, study, reading or something else. At the end of the day or the week, your recap shows how much time you focused and where it went.</p>
+            <ul class="chips"><li style="--c:#7CA3DD"><i></i>Work</li><li style="--c:#F6AF87"><i></i>Study</li><li style="--c:#8ADC7D"><i></i>Writing</li><li style="--c:#F2DCA4"><i></i>Reading</li><li style="--c:#DC8E7D"><i></i>Drawing</li><li style="--c:#DC7DC7"><i></i>Meditation</li><li style="--c:#7DD6DC"><i></i>Workout</li><li style="--c:#8E9BAE"><i></i>Others</li></ul>
+          </div>
+          <div class="panel-media">
+            <img class="shot" src="/images/shot-android-stats.webp" alt="Foca focus statistics" width="540" height="1041" loading="lazy">
+            <img class="shot" src="/images/shot-android-category.webp" alt="Choosing a focus category in Foca" width="540" height="1041" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="wrap">
+        <div class="score-wrap reveal">
+          <img class="score-img" src="/images/play-listing.webp" alt="Foca's screenshots on Google Play: ambient sounds, guided stretch exercise and focus statistics" width="1100" height="852" loading="lazy">
+          <div class="score">
+            <p class="eyebrow">Rated on Google Play</p>
+            <p class="score-num">4.4</p>
+            <p class="score-stars"><span class="meter" style="--v:88%" role="img" aria-label="Rated 4.4 out of 5"></span></p>
+            <p class="score-meta">2,686 ratings · 100K+ downloads</p>
+            <a class="btn btn-ghost btn-sm" href="https://play.google.com/store/apps/details?id=com.pomodoro.foca&amp;showAllReviews=true">Read every review on Google Play →</a>
+          </div>
+        </div>
+        <div class="reviews">
+          <figure class="review big reveal">
+            <figcaption class="review-label">Still here, years later</figcaption>
+            <blockquote>… I still use this app in 2025 and I've logged thousands of hours of work on it. it carries me through so much.</blockquote>
+            <p class="review-meta"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> Google Play review · May 2025</p>
+          </figure>
+          <figure class="review reveal">
+            <figcaption class="review-label">On the sounds</figcaption>
+            <blockquote>Background noise is very calming. It helped me to stay focused and relaxed at the same time.</blockquote>
+            <p class="review-meta"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> Google Play review · Apr 2021</p>
+          </figure>
+          <figure class="review reveal">
+            <figcaption class="review-label">On the stretch breaks</figcaption>
+            <blockquote>especially good because it has a special stretching timer in between pomodoro sessions apart from breaks, loving it!</blockquote>
+            <p class="review-meta"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> Google Play review · Aug 2021</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Good to know.</h2>
+          <p>Setting Foca up on your phone? The <a href="/faq.html">help center</a> has notification and background tips.</p>
+        </div>
+        <div class="qa">
+          <div class="qa-item reveal">
+            <h3>What does Foca do?</h3>
+            <p>Foca is a Pomodoro-style focus timer for Android. It plays background sounds while you work, guides a short stretch when you rest, can run rounds back to back with Auto-Run, and keeps statistics of your focus time.</p>
+          </div>
+          <div class="qa-item reveal">
+            <h3>Why not just use a regular timer?</h3>
+            <p>A plain timer only tells you when to stop. Foca also helps you settle in, with soundscapes such as forest, waves or café, and helps you recover, with a guided stretch in every break.</p>
+          </div>
+          <div class="qa-item reveal">
+            <h3>Does it cost anything?</h3>
+            <p>Downloading Foca from Google Play is free. Foca Plus is an optional upgrade that unlocks extra sounds and lets you choose your own number of Auto-Run rounds.</p>
+          </div>
+          <div class="qa-item reveal">
+            <h3>Which devices can I use it on?</h3>
+            <p>Android phones and tablets. You can get Foca from Google Play.</p>
+          </div>
+          <div class="qa-item about reveal" id="team">
+            <h3>Who makes Foca?</h3>
+            <p>FocaZen Tech, a small independent studio. Foca started in 2020, when working from home left us scattered and stiff from sitting all day, so we made the timer we wanted: simple, quiet, and kind to your back. Write to us at <a href="mailto:foca.timer.app@gmail.com">foca.timer.app@gmail.com</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cta reveal">
+          <div>
+            <h2>Your next break could be a stretch.</h2>
+            <p>Get Foca free on Google Play and start your first round today.</p>
+          </div>
+          <div class="cta-side">
+            <a class="badge" data-app="foca" data-platform="android" data-campaign="web_home_cta_android" href="https://play.google.com/store/apps/details?id=com.pomodoro.foca&amp;referrer=utm_source%3Dfocazen.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dhome_cta_android"><img src="/images/google-play.svg" alt="Get it on Google Play" width="135" height="40"></a>
+            <img class="qr" src="/images/qr/foca-android.svg" alt="QR code to download Foca for Android" width="104" height="104" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/"><img src="/images/icon-foca.png" alt="" width="30" height="30">FocaZen Tech</a>
+          <p>A calm focus timer for Android: sound for the work, a stretch for the break.</p>
+        </div>
+        <div>
+          <h3>Foca</h3>
+          <ul>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/guides/pomodoro-timer-with-stretch-breaks.html">Stretch breaks</a></li>
+            <li><a href="/guides/">Guides</a></li>
+            <li><a data-app="foca" data-platform="android" data-campaign="web_footer_android" href="https://play.google.com/store/apps/details?id=com.pomodoro.foca&amp;referrer=utm_source%3Dfocazen.github.io%26utm_medium%3Dwebsite%26utm_campaign%3Dfooter_android">Google Play</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Support</h3>
+          <ul>
+            <li><a href="/faq.html">Help center</a></li>
+            <li><a href="mailto:foca.timer.app@gmail.com">Contact</a></li>
+            <li><a href="/privacy-policy.html">Privacy</a></li>
+            <li><a href="/terms-of-use.html">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© FocaZen Tech</span>
+        <a href="mailto:foca.timer.app@gmail.com">foca.timer.app@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/site.js"></script>
+  <script src="/js/track-store.js"></script>
+</body>
+</html>
